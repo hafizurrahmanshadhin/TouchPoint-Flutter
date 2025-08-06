@@ -1,0 +1,25 @@
+<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="25" height="24" fill="#242424"/>
+<g id="Profile Setup" clip-path="url(#clip0_0_1)">
+<rect width="360" height="1095" transform="translate(-168 -152)" fill="white"/>
+<g id="Frame 451">
+<g id="Frame 450">
+<g id="Frame 448">
+<g id="Frame 437">
+<rect x="-23.3369" y="-23.5" width="71" height="71" rx="35.5" stroke="#15191F"/>
+<g id="user-add-02">
+<path id="Vector" d="M5.34315 15.2964C4.08557 16.0335 0.788298 17.5386 2.79656 19.422C3.77758 20.342 4.87018 21 6.24385 21H14.0823C15.456 21 16.5486 20.342 17.5296 19.422C19.5379 17.5386 16.2406 16.0335 14.983 15.2964C12.034 13.5679 8.29214 13.5679 5.34315 15.2964Z" stroke="#282828" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M14.1631 7C14.1631 9.20914 12.3722 11 10.1631 11C7.95395 11 6.16309 9.20914 6.16309 7C6.16309 4.79086 7.95395 3 10.1631 3C12.3722 3 14.1631 4.79086 14.1631 7Z" stroke="#282828" stroke-width="1.5"/>
+<path id="Vector_3" d="M19.6631 4V9M22.1631 6.5H17.1631" stroke="#282828" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_1">
+<rect width="360" height="1095" fill="white" transform="translate(-168 -152)"/>
+</clipPath>
+</defs>
+</svg>

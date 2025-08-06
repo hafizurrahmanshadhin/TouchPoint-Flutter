@@ -1,0 +1,154 @@
+import 'dart:convert';
+
+class ActivitychartModel {
+    bool? status;
+    String? message;
+    int? code;
+    String? day;
+    String? weekDay;
+    List<Datum>? data;
+
+    ActivitychartModel({
+        this.status,
+        this.message,
+        this.code,
+        this.day,
+        this.weekDay,
+        this.data,
+    });
+
+    ActivitychartModel copyWith({
+        bool? status,
+        String? message,
+        int? code,
+        String? day,
+        String? weekDay,
+        List<Datum>? data,
+    }) => 
+        ActivitychartModel(
+            status: status ?? this.status,
+            message: message ?? this.message,
+            code: code ?? this.code,
+            day: day ?? this.day,
+            weekDay: weekDay ?? this.weekDay,
+            data: data ?? this.data,
+        );
+
+    factory ActivitychartModel.fromRawJson(String str) => ActivitychartModel.fromJson(json.decode(str));
+
+    String toRawJson() => json.encode(toJson());
+
+    factory ActivitychartModel.fromJson(Map<String, dynamic> json) => ActivitychartModel(
+        status: json["status"],
+        message: json["message"],
+        code: json["code"],
+        day: json["day"],
+        weekDay: json["week_day"],
+        data: json["data"] == null ? [] : List<Datum>.from(json["data"]!.map((x) => Datum.fromJson(x))),
+    );
+
+    Map<String, dynamic> toJson() => {
+        "status": status,
+        "message": message,
+        "code": code,
+        "day": day,
+        "week_day": weekDay,
+        "data": data == null ? [] : List<dynamic>.from(data!.map((x) => x.toJson())),
+    };
+}
+
+class Datum {
+    String? day;
+    DateTime? date;
+    int? total;
+    int? completed;
+    int? incomplete;
+    List<Segment>? segments;
+
+    Datum({
+        this.day,
+        this.date,
+        this.total,
+        this.completed,
+        this.incomplete,
+        this.segments,
+    });
+
+    Datum copyWith({
+        String? day,
+        DateTime? date,
+        int? total,
+        int? completed,
+        int? incomplete,
+        List<Segment>? segments,
+    }) => 
+        Datum(
+            day: day ?? this.day,
+            date: date ?? this.date,
+            total: total ?? this.total,
+            completed: completed ?? this.completed,
+            incomplete: incomplete ?? this.incomplete,
+            segments: segments ?? this.segments,
+        );
+
+    factory Datum.fromRawJson(String str) => Datum.fromJson(json.decode(str));
+
+    String toRawJson() => json.encode(toJson());
+
+    factory Datum.fromJson(Map<String, dynamic> json) => Datum(
+        day: json["day"],
+        date: json["date"] == null ? null : DateTime.parse(json["date"]),
+        total: json["total"],
+        completed: json["completed"],
+        incomplete: json["incomplete"],
+        segments: json["segments"] == null ? [] : List<Segment>.from(json["segments"]!.map((x) => Segment.fromJson(x))),
+    );
+
+    Map<String, dynamic> toJson() => {
+        "day": day,
+        "date": "${date!.year.toString().padLeft(4, '0')}-${date!.month.toString().padLeft(2, '0')}-${date!.day.toString().padLeft(2, '0')}",
+        "total": total,
+        "completed": completed,
+        "incomplete": incomplete,
+        "segments": segments == null ? [] : List<dynamic>.from(segments!.map((x) => x.toJson())),
+    };
+}
+
+class Segment {
+    int? incompleteCount;
+    String? color;
+    int? completedCount;
+
+    Segment({
+        this.incompleteCount,
+        this.color,
+        this.completedCount,
+    });
+
+    Segment copyWith({
+        int? incompleteCount,
+        String? color,
+        int? completedCount,
+    }) => 
+        Segment(
+            incompleteCount: incompleteCount ?? this.incompleteCount,
+            color: color ?? this.color,
+            completedCount: completedCount ?? this.completedCount,
+        );
+
+    factory Segment.fromRawJson(String str) => Segment.fromJson(json.decode(str));
+
+    String toRawJson() => json.encode(toJson());
+
+    factory Segment.fromJson(Map<String, dynamic> json) => Segment(
+        incompleteCount: json["incomplete_count"],
+        color: json["color"],
+        completedCount: json["completed_count"],
+    );
+
+    Map<String, dynamic> toJson() => {
+        "incomplete_count": incompleteCount,
+        "color": color,
+        "completed_count": completedCount,
+    };
+}

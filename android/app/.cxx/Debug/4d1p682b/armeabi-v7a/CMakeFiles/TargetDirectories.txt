@@ -1,0 +1,2 @@
+C:/Jahid/softvence_project/tbriggs_flutter/android/app/.cxx/Debug/4d1p682b/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Jahid/softvence_project/tbriggs_flutter/android/app/.cxx/Debug/4d1p682b/armeabi-v7a/CMakeFiles/rebuild_cache.dir
